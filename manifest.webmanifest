@@ -1,0 +1,25 @@
+
+{
+  "name": "Sara Electronics Assistant",
+  "short_name": "SaraApp",
+  "description": "Advanced electronics laboratory assistant and calculator.",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "./",
+  "start_url": "./",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/192/192440.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/512/512440.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
